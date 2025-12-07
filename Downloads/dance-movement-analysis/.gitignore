@@ -1,0 +1,12 @@
+﻿venv/
+tmp/
+out*.mp4
+*.mp4
+*.avi
+__pycache__/
+*.pyc
+.detected_frames/
+detected_frames/
+*.sqlite3
+.DS_Store
+.vscode/
